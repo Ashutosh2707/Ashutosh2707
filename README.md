@@ -10,7 +10,7 @@ I enjoy learning new technologies, solving programming problems, and building pr
 
 🚀 About Me
 
-- 🎓 Pursuing B.Tech in CSE (AI & ML) at Gurugram University.
+- 🎓 Pursuing B.Tech in CSE (AI) at Gurugram University.
 - 💻 Interested in Software Development and Artificial Intelligence.
 - 🌱 Continuously learning programming and exploring new technologies.
 - 🧠 Building my problem-solving and programming skills.
@@ -21,7 +21,7 @@ I enjoy learning new technologies, solving programming problems, and building pr
 
 🛠️ Technical Skills
 
-- Languages: C, Python
+- Languages: C, Python, R-Programming
 - Core Interests: Software Development, Artificial Intelligence & Machine Learning
 - Currently Building: Programming fundamentals and practical development skills.
 ---
