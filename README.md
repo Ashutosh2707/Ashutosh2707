@@ -1,6 +1,6 @@
 👋 Hi, I'm Ashutosh!
 
-💻 B.Tech CSE (Artificial Intelligence & Machine Learning) Student | Aspiring Software Developer
+💻 B.Tech CSE (Artificial Intelligence) Student | Aspiring Software Developer
 
 I'm a Computer Science undergraduate at Gurugram University, passionate about technology, software development, and Artificial Intelligence.
 
